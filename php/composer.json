@@ -1,0 +1,46 @@
+{
+  "name": "crawlora/openf1",
+  "description": "PHP client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings, session results, lap data, telemetry, positions, and team radio.",
+  "keywords": [
+    "crawlora",
+    "api-client",
+    "sdk",
+    "web-scraping",
+    "scraping-api",
+    "openf1",
+    "openf1-api",
+    "openf1-scraper",
+    "openf1-data",
+    "openf1-formula-1-meetings",
+    "openf1-session-results",
+    "openf1-lap-data",
+    "openf1-telemetry",
+    "openf1-positions",
+    "openf1-team-radio"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Crawlora\\Openf1\\": "src/Crawlora/Openf1/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Crawlora\\Openf1\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/client_test.php"
+  },
+  "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=openf1-php-homepage",
+  "support": {
+    "source": "https://github.com/Crawlora-org/crawlora-openf1",
+    "docs": "https://github.com/Crawlora-org/crawlora-openf1/blob/main/php/README.md"
+  }
+}
